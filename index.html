@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Divisi Media — Islamic Tech Fest 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,600&family=DM+Serif+Display:ital@0;1&family=Nunito+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+:root{--maroon:#3c0a17;--maroon-deep:#1a040a;--maroon-soft:#5a1524;--gold:#d6b35b;--gold-soft:#efd993;--cream:#fbf6ea;--text:#f6efe2;--muted:rgba(246,239,226,.72);--line:rgba(214,179,91,.22);--panel:rgba(255,255,255,.035);--serif:'Playfair Display',Georgia,serif;--sans:'DM Sans','Segoe UI',sans-serif;--max:1180px}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{font-family:var(--sans);color:var(--text);background:radial-gradient(900px 500px at 72% -8%,rgba(214,179,91,.11),transparent 62%),linear-gradient(180deg,#18040a 0%,#2d0711 24%,#2d0711 72%,#18040a 100%);line-height:1.7;overflow-x:hidden}.wrap{max-width:var(--max);margin:auto;padding:0 clamp(20px,5vw,72px)}a{color:inherit}.progress{position:fixed;z-index:99;left:0;top:0;width:0;height:3px;background:linear-gradient(90deg,var(--gold),var(--gold-soft));box-shadow:0 0 20px rgba(214,179,91,.45)}
+.topbar{position:sticky;top:0;z-index:50;background:rgba(24,4,10,.76);backdrop-filter:blur(18px);border-bottom:1px solid rgba(214,179,91,.12)}.topbar-inner{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:12px;text-decoration:none;flex:none}.seal{width:40px;height:40px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold-soft);font-family:var(--serif);font-size:.9rem}.brand b{font-size:.75rem;letter-spacing:.18em;color:var(--gold-soft);font-weight:600}.nav{display:flex;gap:4px;overflow:auto}.nav a{font-size:.78rem;color:rgba(246,239,226,.65);text-decoration:none;padding:10px 12px;border-radius:10px;white-space:nowrap}.nav a:hover,.nav a.active{color:var(--cream);background:rgba(214,179,91,.08)}
+.hero{padding:92px 0 110px;display:grid;grid-template-columns:1.1fr .9fr;gap:54px;align-items:end;position:relative}.hero:before{content:"01";position:absolute;right:0;top:34px;font-family:var(--serif);font-size:9rem;color:rgba(214,179,91,.045);line-height:1}.hero-copy{max-width:720px}.eyebrow{display:inline-flex;align-items:center;gap:12px;color:var(--gold-soft);font-size:.72rem;letter-spacing:.26em;text-transform:uppercase;font-weight:700}.eyebrow:before{content:"";width:34px;height:1px;background:var(--gold)}.hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(3.4rem,8vw,7rem);line-height:.95;letter-spacing:-.03em;margin-top:22px}.hero h1 span{display:block;margin-top:18px;font-family:var(--sans);font-size:.7rem;line-height:1.5;letter-spacing:.27em;color:var(--gold-soft);font-weight:600;text-transform:uppercase}.hero p{margin-top:28px;max-width:680px;color:var(--muted);font-size:1.03rem}.hero-note{justify-self:end;width:min(100%,360px);padding:30px 28px;border-top:1px solid var(--gold);border-bottom:1px solid rgba(214,179,91,.18);background:linear-gradient(180deg,rgba(255,255,255,.025),transparent)}.hero-note .kicker{font-size:.68rem;text-transform:uppercase;letter-spacing:.2em;color:var(--gold-soft);font-weight:700}.hero-note h3{font-family:var(--serif);font-size:1.5rem;margin:12px 0 8px;color:var(--cream)}.hero-note p{margin:0;font-size:.9rem;line-height:1.7}
+section{padding:104px 0}.section-head{display:grid;grid-template-columns:.65fr 1.35fr;gap:30px;align-items:end;margin-bottom:52px}.section-head .eyebrow{align-self:start;margin-top:8px}.title{font-family:var(--serif);font-weight:600;font-size:clamp(2rem,4vw,3.2rem);line-height:1.05;color:var(--cream)}.lead{margin-top:18px;color:var(--muted);max-width:760px;font-size:1rem}
+.panel{border:1px solid var(--line);background:linear-gradient(145deg,rgba(90,21,36,.52),rgba(24,4,10,.62));box-shadow:0 28px 70px rgba(0,0,0,.24)}.mission{display:grid;grid-template-columns:.75fr 1.25fr;min-height:410px}.mission-left{padding:48px;border-right:1px solid var(--line);display:flex;align-items:flex-end}.mission-word{font-family:var(--serif);font-size:clamp(4rem,8vw,7rem);line-height:.82;color:var(--gold-soft);letter-spacing:-.04em}.mission-right{padding:48px}.mini-label{font-size:.68rem;letter-spacing:.25em;text-transform:uppercase;color:var(--gold-soft);font-weight:700}.mission h3{font-family:var(--serif);font-size:1.35rem;margin:10px 0 10px}.mission p,.mission li{color:var(--muted);font-size:.95rem}.mission-block+ .mission-block{margin-top:34px}.mission ul{list-style:none;display:grid;gap:12px;margin-top:10px}.mission li{padding-left:20px;position:relative}.mission li:before{content:'—';position:absolute;left:0;color:var(--gold)}
+.editorial-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:18px}.editorial-card{grid-column:span 4;padding:30px 28px;border-top:1px solid var(--line);position:relative;background:linear-gradient(180deg,rgba(255,255,255,.025),transparent);transition:.3s}.editorial-card:nth-child(1),.editorial-card:nth-child(4){grid-column:span 5}.editorial-card:nth-child(2),.editorial-card:nth-child(5){grid-column:span 3}.editorial-card:nth-child(3),.editorial-card:nth-child(6){grid-column:span 4}.editorial-card:hover{background:rgba(214,179,91,.035);transform:translateY(-4px)}.num{font-family:var(--serif);color:var(--gold);font-size:1.4rem}.editorial-card h3{font-family:var(--serif);font-size:1.35rem;margin:12px 0 8px}.editorial-card p{font-size:.9rem;color:var(--muted)}.quote{max-width:770px;margin:54px auto 0;text-align:center;font-family:var(--serif);font-style:italic;font-size:clamp(1.6rem,3vw,2.3rem);line-height:1.35;color:var(--gold-soft)}
+.roles{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.role{padding:32px 22px;border-right:1px solid var(--line)}.role:last-child{border-right:0}.role .icon{font-size:1rem;color:var(--gold);margin-bottom:18px}.role h3{font-family:var(--serif);font-size:1.2rem;margin-bottom:8px}.role p{font-size:.85rem;color:var(--muted)}
+.event-map{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line)}.event-item{padding:34px 28px;border-bottom:1px solid var(--line)}.event-item:nth-child(odd){border-right:1px solid var(--line)}.event-top{display:flex;justify-content:space-between;gap:18px;align-items:baseline}.phase-label{font-size:.68rem;text-transform:uppercase;letter-spacing:.24em;color:var(--gold-soft);font-weight:700}.event-item h3{font-family:var(--serif);font-size:1.5rem;margin:10px 0}.event-item ul{list-style:none;display:grid;gap:8px}.event-item li{padding-left:18px;position:relative;color:var(--muted);font-size:.9rem}.event-item li:before{content:'◆';font-size:.4rem;position:absolute;left:0;top:7px;color:var(--gold)}
+.timeline{max-width:960px;margin:auto;position:relative}.timeline:before{content:"";position:absolute;left:23px;top:0;bottom:0;width:1px;background:linear-gradient(var(--gold),rgba(214,179,91,.05))}.step{display:grid;grid-template-columns:48px 1fr;gap:22px;margin-bottom:28px}.dot{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--maroon);border:1px solid var(--gold);color:var(--gold-soft);font-family:var(--serif);z-index:1}.stepbox{padding:2px 0 0;border-bottom:1px solid rgba(214,179,91,.14);padding-bottom:24px}.stepbox h3{font-family:var(--serif);font-size:1.3rem}.stepbox p{font-size:.9rem;color:var(--muted);margin-top:6px}
+.phase{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.phase .card{padding:34px 28px;border-right:1px solid var(--line);background:transparent}.phase .card:last-child{border-right:0}.card h3{font-family:var(--serif);font-size:1.4rem;margin:10px 0 16px}.card ul{list-style:none;display:grid;gap:9px}.card li{font-size:.9rem;color:var(--muted);padding-left:18px;position:relative}.card li:before{content:'—';position:absolute;left:0;color:var(--gold)}
+.deliver{display:grid;grid-template-columns:repeat(2,1fr);gap:0;border-top:1px solid var(--line)}.item{padding:24px 24px;border-bottom:1px solid var(--line)}.item:nth-child(odd){border-right:1px solid var(--line)}.item h3{font-family:var(--serif);font-size:1.1rem;color:var(--cream)}.item p{font-size:.85rem;color:var(--muted);margin-top:5px}
+.standard{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}.standard .item{background:#32101a;min-height:180px;border:0}.standard .badge{font-family:var(--serif);font-size:1.25rem;color:var(--gold);margin-bottom:20px}.standard h3{font-family:var(--serif);font-size:1.15rem}.standard p{font-size:.84rem;color:var(--muted);margin-top:6px}
+.cta{padding:64px 48px;text-align:center}.cta .eyebrow{justify-content:center}.cta h2{font-family:var(--serif);font-size:clamp(2rem,4vw,3rem);margin-top:18px}.cta p{max-width:720px;margin:16px auto 28px;color:var(--muted)}.btn{display:inline-flex;padding:13px 24px;border:1px solid var(--gold);text-decoration:none;font-weight:700;color:var(--gold-soft);transition:.25s}.btn:hover{background:var(--gold);color:var(--maroon-deep)}footer{padding:54px 0 70px;text-align:center;color:rgba(246,239,226,.45);font-size:.72rem;letter-spacing:.18em;text-transform:uppercase}.back{position:fixed;right:22px;bottom:22px;width:44px;height:44px;border:1px solid rgba(214,179,91,.3);background:rgba(24,4,10,.86);display:grid;place-items:center;text-decoration:none;color:var(--gold-soft)}
+@media(max-width:900px){.hero{grid-template-columns:1fr}.hero-note{justify-self:start;width:100%;max-width:520px}.section-head{grid-template-columns:1fr}.editorial-card,.editorial-card:nth-child(n){grid-column:span 6}.roles{grid-template-columns:1fr 1fr}.role:nth-child(2){border-right:0}.role:nth-child(-n+2){border-bottom:1px solid var(--line)}.event-map{grid-template-columns:1fr}.event-item:nth-child(odd){border-right:0}.phase{grid-template-columns:1fr}.phase .card{border-right:0;border-bottom:1px solid var(--line)}.phase .card:last-child{border-bottom:0}.standard{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.topbar-inner{align-items:flex-start;flex-direction:column;padding-top:12px;padding-bottom:12px}.nav{width:100%}.hero{padding:70px 0 80px}.hero h1{font-size:clamp(3rem,16vw,5rem)}section{padding:78px 0}.mission{grid-template-columns:1fr}.mission-left{border-right:0;border-bottom:1px solid var(--line);padding:32px}.mission-right{padding:32px}.editorial-card,.editorial-card:nth-child(n){grid-column:span 12}.roles{grid-template-columns:1fr}.role,.role:nth-child(2){border-right:0}.role{border-bottom:1px solid var(--line)}.role:last-child{border-bottom:0}.deliver{grid-template-columns:1fr}.item:nth-child(odd){border-right:0}.standard{grid-template-columns:1fr}.cta{padding:42px 26px}}
+</style>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<nav class="topbar"><div class="topbar-inner wrap">
+<a class="brand" href="First_Gathering_ITF_2026_Maroon_Gold.html"><span class="seal">M</span><b>ITF 2026 · DIVISI MEDIA</b></a>
+<div class="nav"><a href="First_Gathering_ITF_2026_Maroon_Gold.html">Beranda</a><a class="active" href="#visi">Visi</a><a href="#peran">Peran</a><a href="#rangkaian">Rangkaian</a><a href="#kerja">Alur Kerja</a><a href="#output">Output</a><a href="#standar">Standar</a></div>
+</div></nav>
+
+<header class="hero wrap" id="top">
+<div class="hero-copy">
+<span class="eyebrow">Islamic Tech Fest 2026</span>
+<h1>DIVISI MEDIA <span>Menata Niat · Menghidupkan Cerita</span></h1>
+<p>Media bukan cuma soal bikin desain atau ambil foto. Kami memastikan perjalanan ITF punya wajah yang konsisten, momen yang terabadikan, dan cerita yang tetap hidup setelah acara selesai.</p>
+</div>
+<div class="hero-note"><div class="kicker">Fokus Utama</div><h3>Make it seen.<br>Make it remembered.</h3><p>Dari konsep visual sampai aftermovie, setiap karya dibuat untuk membantu orang merasakan ITF—bahkan lewat layar.</p></div>
+</header>
+
+<section id="visi"><div class="wrap">
+<div class="section-head"><span class="eyebrow">Arah Divisi</span><h2 class="title">Visi & Misi Media</h2><p class="lead">Fokusnya bukan sekadar menghasilkan desain atau mengambil foto, tetapi memastikan pesan dan pengalaman ITF tersampaikan melalui media yang rapi, kuat, dan bermakna.</p></div>
+<div class="panel mission"><div class="mission-left"><div class="mission-word">MEDIA<br>ITF</div></div><div class="mission-right"><div class="mission-block"><span class="mini-label">Arah Divisi</span><h3>Visi</h3><p>Menjadi divisi yang mampu membangun identitas visual Islamic Tech Fest 2026, menangkap perjalanan kegiatan secara utuh, serta menghadirkan karya media yang memperkuat pengalaman mahasiswa baru muslim Fakultas Teknik UGM.</p></div><div class="mission-block"><span class="mini-label">Cara Jalan</span><h3>Misi</h3><ul><li>Menerjemahkan tema “Menata Niat di Tengah Perjalanan Hidup” ke dalam pendekatan visual dan storytelling.</li><li>Menyiapkan kebutuhan desain dan dokumentasi secara terencana sebelum hari-H.</li><li>Mengabadikan momen penting dengan kualitas visual yang layak menjadi arsip.</li><li>Menyajikan hasil media secara konsisten, cepat, dan relevan dengan kebutuhan acara.</li><li>Menyusun arsip foto, video, desain, dan aset digital secara rapi untuk organisasi.</li></ul></div></div>
+</div></section>
+
+<section id="peran"><div class="wrap">
+<div class="section-head"><span class="eyebrow">Apa yang Dikerjakan</span><h2 class="title">Peran Utama Divisi Media</h2><p class="lead">Enam peran inti berikut menjadi fokus kerja Media agar keberadaan divisi tidak berhenti pada produksi konten, tetapi memberi dampak nyata pada keseluruhan event.</p></div>
+<div class="grid three">
+<div class="card"><span class="num">01</span><h3>Visual Identity</h3><p>Membangun bahasa visual ITF: gaya desain, tipografi, warna, elemen grafis, template, dan konsistensi tampilan.</p></div>
+<div class="card"><span class="num">02</span><h3>Creative Production</h3><p>Menghasilkan materi kreatif yang membantu menyampaikan suasana, informasi, dan karakter kegiatan secara menarik.</p></div>
+<div class="card"><span class="num">03</span><h3>Photography</h3><p>Menangkap momen, ekspresi, interaksi, suasana, detail, dan kejadian penting selama rangkaian kegiatan.</p></div>
+<div class="card"><span class="num">04</span><h3>Videography</h3><p>Mengambil footage terarah untuk kebutuhan dokumentasi, highlight, reels, recap, dan aftermovie.</p></div>
+<div class="card"><span class="num">05</span><h3>Visual Experience</h3><p>Memastikan elemen visual yang tampak di lokasi—signage, titik visual, materi venue, dan kebutuhan kreatif—terasa satu identitas.</p></div>
+<div class="card"><span class="num">06</span><h3>Archive & Asset Management</h3><p>Mengelola file final, backup, penamaan folder, seleksi aset, serta arsip dokumentasi ITF agar mudah digunakan kembali.</p></div>
+</div>
+<div class="quote">“Kami tidak hanya merekam apa yang terjadi. Kami menjaga bagaimana perjalanan ITF akan diingat.”</div>
+</div></section>
+
+<section><div class="wrap">
+<div class="section-head"><span class="eyebrow">Fokus Keahlian</span><h2 class="title">Yang Kami Kerjakan</h2></div>
+<div class="roles">
+<div class="role"><div class="icon">✦</div><h3>Graphic Design</h3><p>Key visual, poster, template, signage, materi visual.</p></div>
+<div class="role"><div class="icon">◉</div><h3>Photography</h3><p>Dokumentasi momen, suasana, portrait, detail.</p></div>
+<div class="role"><div class="icon">▶</div><h3>Videography</h3><p>Footage, reels, highlight, recap, aftermovie.</p></div>
+<div class="role"><div class="icon">✧</div><h3>Creative</h3><p>Ide konten, storytelling, konsep visual, pengalaman.</p></div>
+</div>
+</div></section>
+
+<section id="rangkaian"><div class="wrap">
+<div class="section-head"><span class="eyebrow">Penerapan di Lapangan</span><h2 class="title">Media dalam Setiap Rangkaian ITF</h2><p class="lead">Setiap kegiatan memiliki karakter berbeda. Karena itu, kebutuhan Media juga disesuaikan dengan momen yang harus dibangun dan diabadikan.</p></div>
+<div class="grid">
+<div class="card"><span class="phase-label">01 · Jelajah KMT</span><h3>Mengabadikan Perjalanan & Eksplorasi</h3><ul><li>Merekam perjalanan peserta dan momen interaksi yang natural.</li><li>Mengambil wide shot untuk menunjukkan suasana dan detail tempat.</li><li>Menyediakan materi visual yang menceritakan pengalaman “menjelajah”.</li><li>Menjaga dokumentasi tetap komunikatif tanpa mengganggu alur kegiatan.</li></ul></div>
+<div class="card"><span class="phase-label">02 · Bazar Buku & Makanan</span><h3>Menghidupkan Suasana Bazar</h3><ul><li>Menampilkan booth, produk, keramaian, dan interaksi peserta.</li><li>Menghasilkan foto yang menarik untuk kebutuhan dokumentasi dan konten.</li><li>Menangkap detail visual yang memberi kesan hangat dan ramai.</li><li>Menyusun materi highlight yang membuat suasana bazar terasa hidup.</li></ul></div>
+<div class="card"><span class="phase-label">03 · Lomba-Lomba</span><h3>Menangkap Energi & Ekspresi</h3><ul><li>Mengambil momen kompetisi, konsentrasi, kemenangan, dan sportivitas.</li><li>Mencari angle yang dinamis dan tidak monoton.</li><li>Merekam interaksi antarpeserta serta dukungan teman.</li><li>Menghasilkan highlight yang terasa energik sekaligus positif.</li></ul></div>
+<div class="card"><span class="phase-label">04 · Tabligh Akbar</span><h3>Menjaga Momen Puncak</h3><ul><li>Menempatkan dokumentasi sebagai prioritas utama dengan standar terbaik.</li><li>Mengambil momen suasana, pembicara, jamaah, dan detail yang relevan.</li><li>Menjaga etika pengambilan gambar agar tidak mengganggu kekhusyukan.</li><li>Menyusun visual penutup yang merangkum perjalanan ITF 2026.</li></ul></div>
+</div>
+</div></section>
+
+<section id="kerja"><div class="wrap">
+<div class="section-head"><span class="eyebrow">Workflow</span><h2 class="title">Cara Kerja Kami</h2><p class="lead">Kerja Media dimulai jauh sebelum kamera dibawa ke lokasi. Perencanaan yang rapi membuat hasil hari-H jauh lebih kuat.</p></div>
+<div class="timeline">
+<div class="step"><div class="dot">01</div><div class="stepbox"><h3>Memahami Tujuan & Tema</h3><p>Memahami konsep ITF, tema “Menata Niat di Tengah Perjalanan Hidup”, karakter audiens, serta tujuan tiap rangkaian.</p></div></div>
+<div class="step"><div class="dot">02</div><div class="stepbox"><h3>Menyusun Konsep Visual</h3><p>Menentukan arah desain, referensi visual, gaya dokumentasi, kebutuhan footage, dan daftar aset yang perlu dibuat.</p></div></div>
+<div class="step"><div class="dot">03</div><div class="stepbox"><h3>Menyiapkan Produksi</h3><p>Membagi tugas, menyiapkan alat, template, shot list, folder kerja, jadwal pengambilan, dan kebutuhan teknis.</p></div></div>
+<div class="step"><div class="dot">04</div><div class="stepbox"><h3>Eksekusi di Lapangan</h3><p>Menghasilkan desain dan dokumentasi sesuai prioritas, sambil tetap adaptif terhadap perubahan situasi acara.</p></div></div>
+<div class="step"><div class="dot">05</div><div class="stepbox"><h3>Seleksi & Editing</h3><p>Menyeleksi hasil terbaik, melakukan editing, menjaga konsistensi warna dan identitas, serta memastikan kualitas akhir.</p></div></div>
+<div class="step"><div class="dot">06</div><div class="stepbox"><h3>Distribusi & Arsip</h3><p>Mengirim output sesuai kebutuhan, menyusun folder final, melakukan backup, dan memastikan aset mudah ditemukan kembali.</p></div></div>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<div class="section-head"><span class="eyebrow">Sebelum · Saat · Setelah</span><h2 class="title">Tanggung Jawab Media Sepanjang Event</h2></div>
+<div class="phase">
+<div class="card"><span class="phase-label">Before Event</span><h3>Sebelum Hari-H</h3><ul><li>Menyusun visual identity dan template.</li><li>Membuat kebutuhan desain yang telah disepakati.</li><li>Menyusun konsep dokumentasi.</li><li>Membuat shot list dan prioritas momen.</li><li>Menyiapkan alat dan sistem penyimpanan.</li></ul></div>
+<div class="card"><span class="phase-label">Saat Acara</span><h3>Saat Hari-H</h3><ul><li>Cover seluruh momen prioritas.</li><li>Menghasilkan foto dan footage terarah.</li><li>Mengambil detail suasana dan ekspresi peserta.</li><li>Menjaga backup dan keamanan file.</li><li>Beradaptasi terhadap perubahan rundown.</li></ul></div>
+<div class="card"><span class="phase-label">After Event</span><h3>Setelah Hari-H</h3><ul><li>Seleksi dan editing dokumentasi.</li><li>Menyusun highlight/recap/aftermovie.</li><li>Menyiapkan final assets.</li><li>Membuat arsip yang terstruktur.</li><li>Menyimpan materi untuk kebutuhan organisasi.</li></ul></div>
+</div>
+</div></section>
+
+<section id="output"><div class="wrap">
+<div class="section-head"><span class="eyebrow">Hasil Kerja</span><h2 class="title">Output yang Harus Dihasilkan</h2><p class="lead">Output dapat berkembang mengikuti kebutuhan teknis, tetapi secara umum Media menargetkan aset yang jelas berikut ini.</p></div>
+<div class="deliver">
+<div class="item"><h3>Key Visual ITF 2026</h3><p>Identitas visual utama yang menjadi dasar berbagai materi.</p></div>
+<div class="item"><h3>Template & Materi Desain</h3><p>Poster, layout informasi, template digital, signage, dan kebutuhan visual.</p></div>
+<div class="item"><h3>Dokumentasi Foto</h3><p>Foto terkurasi untuk tiap rangkaian kegiatan, momen utama, peserta, panitia, dan suasana.</p></div>
+<div class="item"><h3>Footage Video</h3><p>Kumpulan footage terarah untuk kebutuhan recap, highlight, dan aftermovie.</p></div>
+<div class="item"><h3>Highlight / Recap</h3><p>Materi singkat yang merangkum energi dan cerita kegiatan secara cepat.</p></div>
+<div class="item"><h3>Aftermovie ITF 2026</h3><p>Karya penutup yang merangkum keseluruhan perjalanan Islamic Tech Fest.</p></div>
+<div class="item"><h3>Asset Library</h3><p>Folder aset final yang tertata, diberi nama jelas, dan siap digunakan kembali.</p></div>
+<div class="item"><h3>Arsip Visual Organisasi</h3><p>Dokumentasi yang dapat menjadi memori dan referensi Keluarga Muslim Teknik.</p></div>
+</div>
+</div></section>
+
+<section id="standar"><div class="wrap">
+<div class="section-head"><span class="eyebrow">Quality Standard</span><h2 class="title">Standar Kerja Media</h2><p class="lead">Karya Media harus indah, tetapi juga tepat guna. Karena itu ada standar yang dijaga dari proses sampai hasil akhir.</p></div>
+<div class="standard">
+<div class="item"><div class="badge">01</div><div><h3>Relevan dengan Tema</h3><p>Visual dan storytelling memiliki hubungan dengan semangat “Menata Niat di Tengah Perjalanan Hidup”.</p></div></div>
+<div class="item"><div class="badge">02</div><div><h3>Konsisten</h3><p>Warna, tipografi, komposisi, dan gaya visual tidak berubah-ubah tanpa alasan.</p></div></div>
+<div class="item"><div class="badge">03</div><div><h3>Tepat Momen</h3><p>Dokumentasi memprioritaskan momen yang benar-benar penting, bukan sekadar banyak foto.</p></div></div>
+<div class="item"><div class="badge">04</div><div><h3>Beretika</h3><p>Pengambilan gambar dan penyajian konten tetap menghormati peserta, suasana acara, dan nilai Islami.</p></div></div>
+<div class="item"><div class="badge">05</div><div><h3>Rapi secara Teknis</h3><p>File terorganisasi, backup aman, format sesuai kebutuhan, dan hasil akhir mudah digunakan.</p></div></div>
+<div class="item"><div class="badge">06</div><div><h3>Story-driven</h3><p>Setiap karya idealnya punya cerita: pembuka, suasana, puncak, dan penutup yang terasa utuh.</p></div></div>
+</div>
+</div></section>
+
+<section><div class="wrap"><div class="panel cta"><h2>Peran Media adalah Menjaga Jejak Perjalanan</h2><p>Ketika rangkaian ITF selesai dan semua orang pulang, karya Media tetap tinggal: menjadi wajah acara, menjadi cerita, dan menjadi memori yang bisa kembali dilihat kapan saja.</p><a class="btn" href="First_Gathering_ITF_2026_Maroon_Gold.html">Kembali ke First Gathering</a></div></div></section>
+<footer class="wrap"><div class="ornament"><span class="line"></span><svg viewBox="0 0 40 40" fill="currentColor"><polygon points="20,2 23.06,12.61 32.73,7.27 27.39,16.94 38,20 27.39,23.06 32.73,32.73 23.06,27.39 20,38 16.94,27.39 7.27,32.73 12.61,23.06 2,20 12.61,16.94 7.27,7.27 16.94,12.61"/></svg><span class="line"></span></div><div style="margin-top:18px">Islamic Tech Fest 2026 · Divisi Media · Keluarga Muslim Teknik</div></footer>
+<a class="back" href="#top" aria-label="Kembali ke atas">↑</a>
+<script>window.addEventListener('scroll',function(){var d=document.documentElement,m=d.scrollHeight-innerHeight,p=m?scrollY/m*100:0;document.getElementById('progress').style.width=p+'%'});</script>
+</body>
+</html>
